@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "putxzclient",
+  "version": "${version}",
+  "name": "PUTXZ CILENT",
+  "description": "Client mod: boost FPS, indikator shield, zoom, indikator minecart, anti-lag entity.",
+  "authors": ["Putxz"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.putxz.client.PutxzClient"]
+  },
+  "mixins": [
+    { "config": "putxzclient.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
